@@ -1,2 +1,57 @@
-# .github
-🌴 Dead Island 2 Cheat Table — unofficial cheat table for Dead Island 2 (2023) on Windows PC. Elemental mods and counter timing carry the fight. Includes God Mode, Infinite Stamina and Unlimited Ammo with setup points and patch caveats.
+# 🌴 Dead Island 2 Cheat Table
+
+`🎮 Dead Island 2` · `Cheat Table` · `Windows PC`
+
+[![Download](https://img.shields.io/static/v1?label=&message=DOWNLOAD&color=E07A37&style=for-the-badge)](https://gozip.lol/dead_island_2_cheat_table)
+
+Entries · Hotkeys · Version notes
+
+---
+
+## 🔥 Overview
+
+Elemental mods and counter timing carry the fight. **Dead Island 2 Cheat Table** is an unofficial third-party cheat table for **Dead Island 2** on Windows PC and lists the entries players reach for first: God Mode, Infinite Stamina, and Unlimited Ammo. Not an official tool; no developer affiliation is claimed.
+
+## 📌 Status
+
+- **Tool type:** unofficial third-party, unverified
+- **Detection status:** not guaranteed, can change after a patch
+- **Before you start:** keep a save backup
+
+Entries target the current build; steps and limits follow the list. Nothing here is confirmed by the developer.
+
+## 🧩 Table Entries
+
+- 🔹 **God Mode** — damage is discarded.
+- 🔹 **Infinite Stamina** — sprint never drains.
+- 🔹 **Unlimited Ammo** — magazines stay full.
+- 🔹 **No Sanity Drain** — sanity holds.
+
+## ⚙️ Loading The Table
+
+1. Attach the table tool to the running game process.
+2. Enable the script that matches the installed build.
+3. Activate single entries instead of the whole list at once.
+
+## 📋 Notes & Limits
+
+- 🔹 Version and offsets change after every patch.
+- 🔹 Offsets break on every patch; the table needs an update.
+- 🔹 Keep a backup of the save before the first run.
+
+---
+
+## 📋 Compatibility & Information
+
+- **Game:** Dead Island 2
+- **Released:** 2023
+- **Genre:** Horror
+- **Platform:** Windows PC (support unverified)
+- **Category:** Cheat Table / Cheat Concept
+- **Release status:** Unverified
+- **Developer affiliation:** Unofficial third-party project
+- **Download:** Unverified third-party file
+
+---
+
+*Dead Island 2 · Cheat Table · Windows PC — unofficial third-party page.*
